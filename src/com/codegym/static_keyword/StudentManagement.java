@@ -17,8 +17,8 @@ public class StudentManagement {
         System.out.println(centerName);
 
         Student sA = new Student();
-        System.out.println(sA.id);
-        System.out.println(sA.name);
+        System.out.println(sA.id); // 0
+        System.out.println(sA.name); // null
 
         String currentYear = Student.getYear();
         System.out.println(currentYear);
